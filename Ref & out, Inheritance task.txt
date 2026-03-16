@@ -1,0 +1,8 @@
+ref & out davranılşarlının value type-larda və reference type-larda necə fərqləndiklərini araşdırırsız.
+
+ref ve out Value tiplərdə  (int)  dəyərin kopyalanması əvəzinə birbaşa stack-dəki orijinalın dəyişdirir. Reference tiplərdə isə obyektin içini deyil, dəyişənin özünü yeni bir obyektə yönləndirir və ya bərabərləşdirir
+
+Class-larda constructor nədir? Nə üçün vacibdir araşdırırsız.
+
+Constructor özü  biz klasdan yeni bir obyekt yaradan zaman avtomatik işə düşür və həmin obyektin dəyərini boş olub olmamasını  təyin edən  metoddu .Obyektə  dəyər vermək və dəyişiklikləri yerinə yetirmək üçün istifadə olunur.Constructor-un əsas məsələsi yaddaşda obyekti  hazır  şəkildə yaranmasını təmin etməsidi.
+
